@@ -1,15 +1,9 @@
-# Paragon City
+# Paragon City v1.1 (static build)
 
-Open-world superhero game (PWA). This folder is the production build, ready to serve from the repo root of a GitHub Pages site at:
+Mobile-first superhero open-world PWA (Vite + three.js). Upload the contents of this folder as-is to any static host (e.g. the GitHub Pages repo root). All paths are relative.
 
-https://war-bahr.github.io/paragon-city/
+- `.nojekyll` stops GitHub Pages from running Jekyll on the files.
+- `sw.js` caches the game for offline play under cache name `paragon-v1-1`; older caches (e.g. `paragon-v1-0`) are deleted on activate.
+- Saves live in localStorage key `herocity.save` and are untouched by this update.
 
-The site uses relative paths (`base: './'`), so it works in that project subpath. `.nojekyll` tells GitHub Pages to serve the files as-is.
-
-Serve locally with any static file server, for example:
-
-```
-npx serve -s . --listen 4173
-```
-
-Then open the address on your phone on the same network, or at http://localhost:4173 on a computer. Installing the app and the offline cache need https (GitHub Pages provides that).
+v1.1: detailed building facades (recessed windows, sills, fire escapes, fins, stone/curtain-wall materials, lit storefronts, rooftop AC/vents/bulkheads), sculpted hero and NPC models, curbs/benches/hydrants/trash cans/bollards, detailed asphalt and sidewalks, leafier trees, drifting clouds, better water, optional Ultra graphics preset, fixed bottom-left joystick, compact tutorial hints.
