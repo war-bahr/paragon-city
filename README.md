@@ -1,4 +1,4 @@
-# Paragon City v1.2 (static build)
+# Paragon City v1.3 (static build)
 
 Mobile-first superhero open-world PWA (Vite + three.js). Upload the contents of this folder as-is to any static host (e.g. the GitHub Pages repo root). All paths are relative.
 
