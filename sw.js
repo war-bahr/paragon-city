@@ -1,15 +1,26 @@
 /* Paragon City offline shell. Bump CACHE when shipping a new build. */
-const CACHE = 'paragon-v1-3';
+const CACHE = 'paragon-v1-4';
 const ASSETS = [
   "./",
   "./assets/index-BfRzPi8O.css",
-  "./assets/index-D498fUJR.js",
+  "./assets/index-fReA4i7g.js",
   "./favicon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",
   "./index.html",
-  "./manifest.webmanifest"
+  "./manifest.webmanifest",
+  "./models/CREDITS.txt",
+  "./models/anim1.glb",
+  "./models/anim2.glb",
+  "./models/hair_beard.glb",
+  "./models/hair_buns.glb",
+  "./models/hair_buzzed.glb",
+  "./models/hair_buzzedfemale.glb",
+  "./models/hair_long.glb",
+  "./models/hair_simpleparted.glb",
+  "./models/ubc_f.glb",
+  "./models/ubc_m.glb"
 ];
 
 self.addEventListener('install', (event) => {
