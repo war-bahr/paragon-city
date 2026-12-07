@@ -1,9 +1,9 @@
 /* Paragon City offline shell. Bump CACHE when shipping a new build. */
-const CACHE = 'paragon-v1-4-1';
+const CACHE = 'paragon-v1-5';
 const ASSETS = [
   "./",
-  "./assets/index-BRRCIA6y.js",
-  "./assets/index-BfRzPi8O.css",
+  "./assets/index-C8fL-Z7m.css",
+  "./assets/index-DIezcyDJ.js",
   "./favicon.svg",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
