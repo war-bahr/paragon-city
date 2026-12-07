@@ -1,0 +1,18 @@
+Paragon City v1.4 character assets
+
+Universal Base Characters - Quaternius - CC0 1.0 (public domain)
+  https://quaternius.com/packs/universalbasecharacters.html
+  https://quaternius.itch.io/universal-base-characters
+  Files: ubc_m.glb, ubc_f.glb, hair_*.glb (re-encoded: WebP textures, meshopt, quantized)
+
+Universal Animation Library - Quaternius - CC0 1.0
+  https://quaternius.com/packs/universalanimationlibrary.html
+  https://quaternius.itch.io/universal-animation-library
+  File: anim1.glb (subset of clips)
+
+Universal Animation Library 2 - Quaternius - CC0 1.0
+  https://quaternius.itch.io/universal-animation-library-2
+  File: anim2.glb (subset of clips)
+
+CC0: no attribution required; credited with thanks. Costumes, masks, clothing, cape, emblems and boss armour are
+painted / generated in-game on top of these models.
